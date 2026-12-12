@@ -12,7 +12,7 @@ dan data produk asli dipertahankan.
 - **Login / Register**, riwayat pesanan, kirim testimoni (disetujui admin dulu)
 - Menu **Berita / Acara / Promosi**
 - **Panel admin** (`/admin`): dashboard, kelola produk (upload foto), pesanan (ubah status, stok kembali bila dibatalkan), moderasi testimoni
-- Tombol WhatsApp melayang, responsif untuk HP
+- Tombol WhatsApp melayang, responsif untuk HPs
 
 ## Instalasi (lokal)
 Prasyarat: PHP 8.2+, Composer, MySQL/MariaDB.
