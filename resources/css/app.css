@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face { font-family: 'AppleGaramond'; src: url('../fonts/AppleGaramond.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'AppleGaramond'; src: url('../fonts/AppleGaramond-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'AppleGaramond'; src: url('../fonts/AppleGaramond-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'AppleGaramond'; src: url('../fonts/AppleGaramond-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+
+@layer base {
+  html { font-size: 17px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-white text-black antialiased; }
+  [x-cloak] { display: none !important; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 bg-black px-5 py-3 text-base font-bold text-white transition hover:bg-neutral-700 disabled:opacity-50; }
+  .btn-outline { @apply inline-flex items-center justify-center gap-2 border border-black px-5 py-3 text-base font-bold text-black transition hover:bg-black hover:text-white; }
+  .btn-wa { @apply inline-flex items-center justify-center gap-2 bg-[#25D366] px-5 py-3 text-base font-bold text-white transition hover:bg-[#1ebe5b]; }
+  .input { @apply w-full border border-neutral-400 bg-white px-3 py-2.5 text-base text-black outline-none transition focus:border-black; }
+  .label { @apply mb-1 block text-sm font-bold; }
+  .err { @apply mt-1 text-sm text-red-600; }
+  .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6; }
+}
