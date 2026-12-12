@@ -18,7 +18,7 @@ dan data produk asli dipertahankan.
 Prasyarat: PHP 8.2+, Composer, MySQL/MariaDB.
 
 ```bash
-composer install
+composer install 
 cp .env.example .env
 php artisan key:generate
 ```
