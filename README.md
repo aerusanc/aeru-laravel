@@ -15,7 +15,7 @@ dan data produk asli dipertahankan.
 - Tombol WhatsApp melayang, responsif untuk HP
 
 ## Instalasi (lokal)
-Prasyarat: PHP 8.2+, Composer, MySQL/MariaDB.
+Prasyarat: PHP 8.2+, Composer, MySQL/MariaDB. 
 
 ```bash
 composer install
